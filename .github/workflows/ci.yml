@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Dummy build step
+        run: |
+          echo "Starting dummy build..."
+          echo "Build successful."
+
+      - name: Dummy test step
+        run: |
+          echo "Running dummy tests..."
+          echo "All tests passed."
